@@ -8,7 +8,6 @@ Para un registro:
      "correo_electronico": "w" <br>
      "password": "y" <br>
      "esAdmin": <bool> <br>
-     <br>
 }
 
 <br>
