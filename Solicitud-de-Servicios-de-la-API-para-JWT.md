@@ -7,7 +7,7 @@ Para un registro:
      "apellido": "z" <br>
      "correo_electronico": "w" <br>
      "password": "y" <br>
-     "esAdmin": <bool> <br>
+     "esAdmin": "<bool>" <br>
 }
 
 <br>
@@ -18,5 +18,5 @@ Para un loggeo:
 {<br>
      "nombre": "x" <br>
      "password": "y" <br>
-     "esAdmin": <bool> <br>
+     "esAdmin": "<bool>" <br>
 }
