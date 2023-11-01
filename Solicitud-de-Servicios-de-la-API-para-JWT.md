@@ -2,19 +2,22 @@ Para crear un usuario o logearse, es necesario hacer el request de la siguiente 
 
 Para un registro:
 
-{
-     "nombre": "x"
-     "apellido": "z"
-     "correo_electronico": "w"
-     "password": "y"
-     "esAdmin": <bool>
-     
+{<br>
+     "nombre": "x" <br>
+     "apellido": "z" <br>
+     "correo_electronico": "w" <br>
+     "password": "y" <br>
+     "esAdmin": <bool> <br>
+     <br>
 }
 
-Para un loggeo:
+<br>
 
-{
-     "nombre": "x"
-     "password": "y"
-     "esAdmin": <bool>
+Para un loggeo:
+<br>
+
+{<br>
+     "nombre": "x" <br>
+     "password": "y" <br>
+     "esAdmin": <bool> <br>
 }
